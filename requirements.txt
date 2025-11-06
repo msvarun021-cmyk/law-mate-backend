@@ -1,0 +1,11 @@
+Flask
+Flask-SQLAlchemy
+Flask-Migrate
+Flask-CORS
+Flask-Bcrypt
+Flask-Login
+python-dotenv
+requests
+reportlab
+gunicorn
+psycopg2-binary
